@@ -1,9 +1,11 @@
-public class WaterPokemon extends SuperPokemon{
+/*
+public class WaterPokemon extends Pokemon{
     private int defence;
     private int attack;
+    PokemonType pokeType;
 
-    public WaterPokemon(String name, int hp, int xp, int defence, int attack){
-        super(name, hp, xp);
+    public WaterPokemon(String name, int hp, int xp, PokemonType[] pokeType, int defence, int attack){
+        super(name, hp, xp, pokeType);
         this.defence = defence;
         this.attack = attack;
     }
@@ -35,3 +37,4 @@ public class WaterPokemon extends SuperPokemon{
         this.attack = attack;
     }
 }
+*/

@@ -1,9 +1,11 @@
-public class ElectricPokemon extends SuperPokemon{
+/*
+public class ElectricPokemon extends Pokemon{
     private String special;
     private String accuracy;
+    PokemonType pokeType;
 
-    public ElectricPokemon(String name, int hp, int xp, String special, String accuracy){
-        super(name, hp, xp);
+    public ElectricPokemon(String name, int hp, int xp, PokemonType[] pokeType, String special, String accuracy){
+        super(name, hp, xp, pokeType);
         this.special = special;
         this.accuracy = accuracy;
     }
@@ -14,7 +16,7 @@ public class ElectricPokemon extends SuperPokemon{
     }
 
     public void voltTackle(String name, String special){
-        System.out.println(name + " has hidden your phone " + special);
+        System.out.println(name + " ate your phone " + special);
     }
 
     //getters
@@ -35,3 +37,4 @@ public class ElectricPokemon extends SuperPokemon{
         this.accuracy = accuracy;
     }
 }
+*/

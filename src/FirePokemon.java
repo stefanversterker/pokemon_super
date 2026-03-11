@@ -1,9 +1,11 @@
-public class FirePokemon extends SuperPokemon {
+/*
+public class FirePokemon extends Pokemon {
     private int height;
     private int weight;
+    PokemonType pokeType;
 
-    public FirePokemon(String name, int hp, int xp, int height, int weight) {
-        super(name, hp, xp);
+    public FirePokemon(String name, int hp, int xp, PokemonType[] pokeType, int height, int weight) {
+        super(name, hp, xp, pokeType);
         this.height = height;
         this.weight = weight;
     }
@@ -35,3 +37,4 @@ public void pyroball(int hp){
         this.weight = weight;
     }
 }
+*/

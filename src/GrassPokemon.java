@@ -1,9 +1,11 @@
-public class GrassPokemon extends SuperPokemon {
+/*
+public class GrassPokemon extends Pokemon {
     private String food;
     private String sound;
+    PokemonType pokeType;
 
-    public GrassPokemon(String name, int hp, int xp, String food, String sound){
-        super(name, hp, xp);
+    public GrassPokemon(String name, int hp, int xp, PokemonType[] pokeType, String food, String sound){
+        super(name, hp, xp, pokeType);
         this.food = food;
         this.sound = sound;
     }
@@ -35,3 +37,4 @@ public class GrassPokemon extends SuperPokemon {
         this.sound = sound;
     }
 }
+*/
